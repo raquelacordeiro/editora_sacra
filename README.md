@@ -41,3 +41,8 @@ Depois, acesse:
 - Atualização de estoque
 - Associação de livros às categorias
 - Validação dos dados cadastrados
+
+## Integrantes do grupo
+
+- Pedro Henrique Silva Gomes de Almeida
+- Raquel de Almeida Cordeiro
